@@ -1,0 +1,10 @@
+build/
+public/app.js
+public/app.js.map
+
+node_modules/
+.DS_Store
+.env
+.env.local
+.vercel
+*.log

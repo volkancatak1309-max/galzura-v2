@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Galzura Intelligence — The Absolute Digital Standard</title>
+  <meta name="description" content="Galzura Intelligence engineers digital supremacy for premium brands. 1200+ projects, 27 countries, 15 years of singular discipline." />
+  <meta name="theme-color" content="#050505" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Manrope:wght@200;300;400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Manrope:wght@200;300;400;500;600;700&display=swap" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Single global WebGL canvas (Active Theory pattern) -->
+  <canvas id="app" aria-hidden="true"></canvas>
+
+  <!-- DOM overlay layer — pointer events disabled at root, enabled per-element -->
+  <div class="dom-overlay">
+
+    <!-- NAV -->
+    <nav class="nav">
+      <a class="nav__brand" href="#top">GALZURA</a>
+      <ul class="nav__links">
+        <li><a href="#studio" data-i18n="nav.studio">Studio</a></li>
+        <li><a href="#work" data-i18n="nav.work">Work</a></li>
+        <li><a href="#process" data-i18n="nav.process">Process</a></li>
+        <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+      <div class="nav__lang">
+        <button data-lang-btn="en" class="lang is-active">EN</button>
+        <span class="lang__sep">|</span>
+        <button data-lang-btn="de" class="lang">DE</button>
+        <span class="lang__sep">|</span>
+        <button data-lang-btn="tr" class="lang">TR</button>
+      </div>
+    </nav>
+
+    <main id="top">
+
+      <!-- HERO -->
+      <section class="hero" id="hero">
+        <div class="hero__grid">
+          <div class="hero__content">
+            <span class="eyebrow" data-reveal="up">
+              <span class="eyebrow__dot"></span>
+              <span data-i18n="hero.eyebrow">Galzura Intelligence — Est. Ankara</span>
+            </span>
+            <h1 class="hero__headline">
+              <span class="hero__line" data-reveal="chars" data-i18n="hero.line1">The Absolute</span>
+              <span class="hero__line hero__line--em" data-reveal="chars" data-i18n="hero.line2">Digital Standard.</span>
+            </h1>
+            <p class="hero__sub" data-reveal="up" data-delay="0.4" data-i18n="hero.sub">
+              Flawless digital architecture meets premium intelligence. We engineer total dominance across Google and generative AI for any sector — in days, not weeks.
+            </p>
+            <div class="hero__actions" data-reveal="up" data-delay="0.6">
+              <a class="btn magnetic" href="#contact" data-magnetic="12">
+                <span data-i18n="hero.cta">Claim Your Authority</span>
+                <span class="btn__arrow">→</span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="hero__indicator" data-reveal="up" data-delay="1.0">
+          <span data-i18n="hero.scroll">Scroll</span>
+          <span class="hero__indicator-line"></span>
+        </div>
+      </section>
+
+      <!-- SERVICES — DNA helix (rendered on global canvas) -->
+      <section class="services" id="services">
+        <div class="services__intro">
+          <span class="eyebrow"><span class="eyebrow__dot"></span><span data-i18n="services.eyebrow">Capabilities</span></span>
+          <h2 class="display" data-reveal="words" data-i18n="services.title">Four pillars, <em>one standard.</em></h2>
+          <p class="lede" data-reveal="up" data-i18n="services.lede">
+            Each discipline is engineered to a singular benchmark — the absolute. Together they form a closed system of digital authority.
+          </p>
+        </div>
+
+        <article class="scene" data-align="right">
+          <div class="scene__text">
+            <span class="scene__index">01 — <span data-i18n="services.s1.kicker">Architecture</span></span>
+            <h3 class="scene__title" data-reveal="words" data-i18n="services.s1.title">Cinematic Architecture</h3>
+            <p class="scene__copy" data-reveal="up" data-i18n="services.s1.copy">Websites hand-carved to the pixel, every transition edited with the rigor of film. No templates, no concessions, no compromise.</p>
+          </div>
+        </article>
+
+        <article class="scene" data-align="left">
+          <div class="scene__text">
+            <span class="scene__index">02 — <span data-i18n="services.s2.kicker">Search</span></span>
+            <h3 class="scene__title" data-reveal="words" data-i18n="services.s2.title">Google Dominance</h3>
+            <p class="scene__copy" data-reveal="up" data-i18n="services.s2.copy">A strategy that targets outcomes, not algorithms. First page in search is the standard, not the exception.</p>
+          </div>
+        </article>
+
+        <article class="scene" data-align="right">
+          <div class="scene__text">
+            <span class="scene__index">03 — <span data-i18n="services.s3.kicker">AI Visibility</span></span>
+            <h3 class="scene__title" data-reveal="words" data-i18n="services.s3.title">Generative AI Visibility</h3>
+            <p class="scene__copy" data-reveal="up" data-i18n="services.s3.copy">Your brand is cited as a source in ChatGPT, Gemini, and Perplexity answers. Your competitor is not.</p>
+          </div>
+        </article>
+
+        <article class="scene" data-align="left">
+          <div class="scene__text">
+            <span class="scene__index">04 — <span data-i18n="services.s4.kicker">Velocity</span></span>
+            <h3 class="scene__title" data-reveal="words" data-i18n="services.s4.title">Measured in Days</h3>
+            <p class="scene__copy" data-reveal="up" data-i18n="services.s4.copy">A team carrying fifteen years of discipline. What competitors deliver in weeks, we complete in days.</p>
+          </div>
+        </article>
+      </section>
+
+      <!-- WORK — 12-col asymmetric grid -->
+      <section class="work" id="work">
+        <header class="section-head">
+          <span class="eyebrow"><span class="eyebrow__dot"></span><span data-i18n="work.eyebrow">Selected Work</span></span>
+          <h2 class="display" data-reveal="words" data-i18n="work.title">Engineered for the <em>uncompromising.</em></h2>
+        </header>
+        <div class="work__grid">
+          <a class="card card--xl" href="https://espace.ae" target="_blank" rel="noopener" data-cover="01">
+            <div class="card__media"><div class="card__cover"></div>
+              <span class="card__sector">Luxury Real Estate</span><span class="card__region">Dubai</span>
+              <h3 class="card__name">Espace</h3></div>
+            <div class="card__foot"><span>espace.ae</span><span class="card__arrow">→</span></div>
+          </a>
+          <a class="card card--s" href="https://ninive.ae" target="_blank" rel="noopener" data-cover="02">
+            <div class="card__media"><div class="card__cover"></div>
+              <span class="card__sector">Hospitality</span><span class="card__region">Dubai</span>
+              <h3 class="card__name">Ninive</h3></div>
+            <div class="card__foot"><span>ninive.ae</span><span class="card__arrow">→</span></div>
+          </a>
+          <a class="card card--tall" href="https://axcapital.ae" target="_blank" rel="noopener" data-cover="03">
+            <div class="card__media"><div class="card__cover"></div>
+              <span class="card__sector">Luxury Real Estate</span><span class="card__region">Dubai</span>
+              <h3 class="card__name">AX Capital</h3></div>
+            <div class="card__foot"><span>axcapital.ae</span><span class="card__arrow">→</span></div>
+          </a>
+          <a class="card card--m" href="https://3fils.com" target="_blank" rel="noopener" data-cover="04">
+            <div class="card__media"><div class="card__cover"></div>
+              <span class="card__sector">Hospitality</span><span class="card__region">Dubai</span>
+              <h3 class="card__name">3 Fils</h3></div>
+            <div class="card__foot"><span>3fils.com</span><span class="card__arrow">→</span></div>
+          </a>
+          <a class="card card--m" href="https://savoy-sharm.com" target="_blank" rel="noopener" data-cover="05">
+            <div class="card__media"><div class="card__cover"></div>
+              <span class="card__sector">Luxury Hospitality</span><span class="card__region">Egypt</span>
+              <h3 class="card__name">Savoy Sharm</h3></div>
+            <div class="card__foot"><span>savoy-sharm.com</span><span class="card__arrow">→</span></div>
+          </a>
+          <a class="card card--banner" href="https://bhomes.com" target="_blank" rel="noopener" data-cover="06">
+            <div class="card__media"><div class="card__cover"></div>
+              <span class="card__sector">Luxury Real Estate</span><span class="card__region">Dubai</span>
+              <h3 class="card__name">Betterhomes</h3></div>
+            <div class="card__foot"><span>bhomes.com</span><span class="card__arrow">→</span></div>
+          </a>
+          <a class="card card--m5" href="https://klinikadentalclinic.ae" target="_blank" rel="noopener" data-cover="07">
+            <div class="card__media"><div class="card__cover"></div>
+              <span class="card__sector">Premium Dental</span><span class="card__region">Dubai</span>
+              <h3 class="card__name">Klinika</h3></div>
+            <div class="card__foot"><span>klinikadentalclinic.ae</span><span class="card__arrow">→</span></div>
+          </a>
+          <a class="card card--s" href="https://precisiondental.ae" target="_blank" rel="noopener" data-cover="08">
+            <div class="card__media"><div class="card__cover"></div>
+              <span class="card__sector">Premium Dental</span><span class="card__region">Dubai</span>
+              <h3 class="card__name">Precision Dental</h3></div>
+            <div class="card__foot"><span>precisiondental.ae</span><span class="card__arrow">→</span></div>
+          </a>
+          <a class="card card--xs" href="https://vkdentdispoliklinigi.com" target="_blank" rel="noopener" data-cover="09">
+            <div class="card__media"><div class="card__cover"></div>
+              <span class="card__sector">Premium Dental</span><span class="card__region">Turkey</span>
+              <h3 class="card__name">VK Dent</h3></div>
+            <div class="card__foot"><span>vkdentdispoliklinigi.com</span><span class="card__arrow">→</span></div>
+          </a>
+        </div>
+      </section>
+
+      <!-- PROCESS -->
+      <section class="process" id="process">
+        <header class="section-head">
+          <span class="eyebrow"><span class="eyebrow__dot"></span><span data-i18n="process.eyebrow">Method</span></span>
+          <h2 class="display" data-reveal="words" data-i18n="process.title">From signal to <em>standard, in five days.</em></h2>
+        </header>
+        <ol class="process__list">
+          <li class="step">
+            <span class="step__num">01</span>
+            <div class="step__body">
+              <h3 class="step__title" data-reveal="words" data-i18n="process.s1.title">Strategic Discovery</h3>
+              <p class="step__copy" data-reveal="up" data-i18n="process.s1.copy">We decode your brand DNA and market positioning within the first 48 hours.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step__num">02</span>
+            <div class="step__body">
+              <h3 class="step__title" data-reveal="words" data-i18n="process.s2.title">Unified Architecture</h3>
+              <p class="step__copy" data-reveal="up" data-i18n="process.s2.copy">Design, code, and content are simultaneously forged by 15 years of singular expertise.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step__num">03</span>
+            <div class="step__body">
+              <h3 class="step__title" data-reveal="words" data-i18n="process.s3.title">Algorithmic Supremacy</h3>
+              <p class="step__copy" data-reveal="up" data-i18n="process.s3.copy">Advanced SEO and AI visibility protocols are hardcoded directly into the core.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step__num">04</span>
+            <div class="step__body">
+              <h3 class="step__title" data-reveal="words" data-i18n="process.s4.title">Absolute Deployment</h3>
+              <p class="step__copy" data-reveal="up" data-i18n="process.s4.copy">Your flawless digital presence launches globally in under five days.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- STUDIO -->
+      <section class="studio" id="studio">
+        <header class="section-head">
+          <span class="eyebrow"><span class="eyebrow__dot"></span><span data-i18n="studio.eyebrow">Studio</span></span>
+          <h2 class="display" data-reveal="words" data-i18n="studio.title">A standard, not <em>a competitor.</em></h2>
+        </header>
+        <div class="studio__philosophy">
+          <p data-reveal="up" data-i18n="studio.p1">Galzura Intelligence was not built to compete. It was forged to establish the definitive benchmark. Over 15 years, across 27 countries and more than 1,200 projects, we have engineered digital supremacy for every conceivable sector.</p>
+          <p data-reveal="up" data-i18n="studio.p2">We strip away the noise of conventional marketing to focus purely on structural perfection. Visuals, logic, and search algorithms are masterfully aligned under one singular vision.</p>
+          <p data-reveal="up" data-i18n="studio.p3">We do not merely build websites. We engineer digital monuments. The standard remains exactly where we leave it.</p>
+        </div>
+        <div class="numbers">
+          <div class="num num--xl">
+            <span class="num__value num__value--gradient" data-counter="1200" data-suffix="+">0</span>
+            <span class="num__label" data-i18n="studio.n1">Projects delivered</span>
+          </div>
+          <div class="num num--m">
+            <span class="num__value" data-counter="30" data-suffix="+">0</span>
+            <span class="num__rule"></span>
+            <span class="num__label" data-i18n="studio.n2">Sectors served</span>
+          </div>
+          <div class="num num--m">
+            <span class="num__value" data-counter="27">0</span>
+            <span class="num__rule"></span>
+            <span class="num__label" data-i18n="studio.n3">Countries engaged</span>
+          </div>
+          <div class="num num--m">
+            <span class="num__value" data-counter="15">0</span>
+            <span class="num__rule"></span>
+            <span class="num__label" data-i18n="studio.n4">Years of discipline</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <section class="cta" id="contact">
+        <a class="cta__type magnetic" href="mailto:volkan.catak@galzura.com" data-magnetic="20">
+          <span class="cta__eyebrow" data-i18n="cta.sub">For those who intend to be live in five days.</span>
+          <span class="cta__headline" data-reveal="chars" data-i18n="cta.title">Your turn.</span>
+          <span class="cta__hint"><span data-i18n="cta.btn">Request a proposal</span> →</span>
+        </a>
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer__inner">
+        <div class="footer__clocks">
+          <div class="clock"><span class="clock__city">Ankara</span><span class="clock__time" data-tz="Europe/Istanbul">--:--:--</span></div>
+          <div class="clock"><span class="clock__city">London</span><span class="clock__time" data-tz="Europe/London">--:--:--</span></div>
+          <div class="clock"><span class="clock__city">Dubai</span><span class="clock__time" data-tz="Asia/Dubai">--:--:--</span></div>
+        </div>
+        <div class="footer__grid">
+          <div class="footer__manifesto">
+            <p class="footer__quote">We do not merely build websites.<br/><em>We engineer digital monuments.</em></p>
+            <span class="footer__tag">Ankara · Global · 2026</span>
+          </div>
+          <nav class="footer__links">
+            <div class="footer__wordmark">GALZURA</div>
+            <ul>
+              <li><a href="#top">Home</a></li>
+              <li><a href="#work">Work</a></li>
+              <li><a href="#process">Process</a></li>
+              <li><a href="#studio">Studio</a></li>
+              <li><a href="mailto:volkan.catak@galzura.com">volkan.catak@galzura.com</a></li>
+              <li><a href="https://wa.me/905535910471" target="_blank" rel="noopener">WhatsApp</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="footer__bottom">
+          <span>© 2026 Galzura Intelligence</span>
+          <span>The standard remains exactly where we leave it.</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

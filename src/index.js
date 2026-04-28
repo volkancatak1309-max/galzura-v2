@@ -39,15 +39,15 @@ async function boot() {
   const helix = new Helix({ webgl })
   webgl.scene.add(helix)
 
-  // Layered render: hero background first, then main scene (helix) on top.
-  const origRender = webgl.renderer.render.bind(webgl.renderer)
+  // Layered render: hero bg paints first, then WebGLApp's tick renders the
+  // global scene (helix) on top with depth cleared. onUpdate runs before the
+  // global render in WebGLApp.#tick, so no renderer monkey-patching needed.
   webgl.renderer.autoClear = false
-  webgl.renderer.render = (scene, camera) => {
+  webgl.onUpdate(() => {
     webgl.renderer.clear(true, true, false)
     heroBg.render(webgl.dt)
     webgl.renderer.clearDepth()
-    origRender(scene, camera)
-  }
+  })
 
   webgl.start()
 
